@@ -1,0 +1,20 @@
+{
+  "name": "mi-proyecto",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "ejercicio1": "node ejercicios/exersice.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TIGERMICKZ/mi-proyecto.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/TIGERMICKZ/mi-proyecto/issues"
+  },
+  "homepage": "https://github.com/TIGERMICKZ/mi-proyecto#readme"
+}
